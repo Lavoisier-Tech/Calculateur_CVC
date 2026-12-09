@@ -19,8 +19,12 @@
                 <h1>convertisseurs / calculateurs</h1>
                 <p class="sub">Génie climatique : huit calculs et un convertisseur d’unités</p>
             </div>
-            <button class="btn s" id="th" type="button">Clair / sombre</button>
+            <div class="hbtns">
+                <a class="btn js-ext" href="#" aria-disabled="true">Extension Chrome</a>
+                <button class="btn s" id="th" type="button">Clair / sombre</button>
+            </div>
         </header>
+        <svg class="ribbon" viewBox="0 0 1000 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 12C83 0 167 0 250 12S417 24 500 12S667 0 750 12S917 24 1000 12" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="14 3" vector-effect="non-scaling-stroke"/></svg>
         <div class="layout">
             <nav class="grid" id="nav" aria-label="Outils"></nav>
             <section class="panel" id="panel">
@@ -37,10 +41,23 @@
                 </div>
             </section>
         </div>
+        <svg class="ribbon ribbon--foot" viewBox="0 0 1000 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 12C83 24 167 24 250 12S417 0 500 12S667 24 750 12S917 0 1000 12" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="14 3" vector-effect="non-scaling-stroke"/></svg>
+        <footer class="band" aria-label="LTS BUILDING">
+            <div class="band__txt">
+                <p class="band__eyebrow">Lavoisier Tech Solutions</p>
+                <p class="band__name">LTS BUILDING</p>
+                <p class="band__slogan">Nothing Lost. Everything Optimized.</p>
+                <p class="band__desc">LTS Building OS, le logiciel de Lavoisier Tech Solutions pour le bâtiment. Ces calculateurs sont un outil gratuit de la maison.</p>
+            </div>
+            <div class="band__act">
+                <a class="btn band__btn" href="https://lavoisier.tech/?utm_source=calculateurs&amp;utm_medium=footer&amp;utm_campaign=lts-building" target="_blank" rel="noopener noreferrer">Découvrir LTS Building OS</a>
+                <a class="btn s band__btn js-ext" href="#" aria-disabled="true">Extension Chrome</a>
+            </div>
+        </footer>
         <div id="bar" aria-hidden="true"></div>
-        
     </div>
     <script src="script.js"></script>
+    <script src="extras.js"></script>
 </body>
 
 </html>
