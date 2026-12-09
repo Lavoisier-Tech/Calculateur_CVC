@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Calculateurs · hydraulique, aéraulique, froid</title>
+    <meta name="claude:search"
+        content="Site de calculateurs pour le génie climatique : puissance et débit hydrauliques, débit d’air, perte de charge, sélection de vanne Kvs, charge de fluide frigorigène en équivalent CO₂, loi d’eau, point de rosée et convertisseur d’unités. Sobre, fond clair ou sombre, titres en grandes capitales étendues, proche d’une boîte à outils d’ingénieur.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600&family=Jost:wght@500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div>
+                <h1>convertisseurs / calculateurs</h1>
+                <p class="sub">Génie climatique : huit calculs et un convertisseur d’unités</p>
+            </div>
+            <button class="btn s" id="th" type="button">Clair / sombre</button>
+        </header>
+        <div class="layout">
+            <nav class="grid" id="nav" aria-label="Outils"></nav>
+            <section class="panel" id="panel">
+                <div>
+                    <h2 id="ptitle"></h2>
+                    <p class="sub" id="psub"></p>
+                    <div id="form" style="margin-top:16px"></div>
+                    <div class="acts"><button class="btn s" id="rst" type="button">Réinitialiser</button></div>
+                </div>
+                <div>
+                    <p class="rl">Résultats</p>
+                    <div id="res" aria-live="polite"></div>
+                    <div class="acts"><button class="btn" id="cp" type="button">Copier les résultats</button></div>
+                </div>
+            </section>
+        </div>
+        <div id="bar" aria-hidden="true"></div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
